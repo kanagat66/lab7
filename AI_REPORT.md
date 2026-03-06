@@ -1,9 +1,5 @@
 # AI Usage Report
 
-**Студент аты:** Orazymbet Fariza
-**Күні:** 27.02.2026
-**Лаборатория:** Lab 07 — Code Splitting with Suspense & Error Boundary  
-
 ## 1. Қолданылған AI құралы
 ChatGPT (OpenAI)
 
